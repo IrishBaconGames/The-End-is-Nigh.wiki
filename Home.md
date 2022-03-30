@@ -86,11 +86,9 @@ If Wabbajack doesn’t recognize your game try launching the game as outlined in
 
 # Post-Installation
 
-## Stock Game
+## Game Folder Files
 
-The End is Nigh comes with the Stock Game Feature which is a copy of a Skyrim installation located within your installation folder, cleaned, and with everything you need to start playing now.
-
-This allows you to not worry about conflicting files with other Vortex or Wabbajack lists. After Wabbajack completes, you don't need to move anything to your regular Skyrim installation. If you wish to change ENB please follow the steps below.
+The End is Nigh uses a few mods that will be required to be moved to your Skyrim Game Directory. Copy these files into your Skyrim Game folder. Mine is at D:\Steam\steamapps\common\Skyrim Special Edition. Yours may differ. I did not feel comfortable putting cleaned masters to include Creation club into a modlist, then including a stock game folder including Bethesda’s .bsa’s in a stock game folder. That's too close piracy for me. The files in the game folders are the manual installation parts of required mods like SKSE and SSE Engine Fixes. They will cause no harm 
 
 ## Creation Club
 
@@ -98,11 +96,17 @@ The End is Nigh uses all of the Creation Club content. It is fully integrated in
 
 ## ENB
 
-The End is Nigh comes with ENB configured to work with Cathedral Weathers.
+The End is Nigh will work without ENB. It will look nicer, lighting will be more realistic, wet surfaces will look wet the sunrise and sunsets will be glorious if you run an ENB. Get it here:
 
-If you want a different ENB. Choose from a wide variety of ENBs on the Nexus that support Cathedral Weathers. Follow the mod author’s instructions to replace the ENB. Any time the ENB mod author refers to your Skyrim Directory, use the stock game directory in The End is Nigh
+http://enbdev.com/download_mod_tesskyrimse.htm
 
-To remove the ENB Delete enblocal.ini, enbseries.ini, d3d11.dll, d3dcompiler_46e.dll, and the enbseries folder from your stock game folder.
+You’ll want the latest version, 0.473 at the time of this writing. Inside your download is a WrapperVersion folder. Inside that folder copy d3d11.dll & d3dcompiler_46e.dll. Paste both of those files into your Skyrim directory.
+
+I will be using The Truth ENB from AFK Mods. It provides a realistic look to Skyrim that I like. It’s not too dark and is less FPS hungry than some ENBs. The Truth is not available on the Nexus. You’ll need to create a free account on AFK Mods to get it. I would have included it with this modlist, but the author did not want it distributed anywhere else. I highly recommend this ENB
+
+https://www.afkmods.com/index.php?/files/file/2241-the-truth-enb/
+
+If you prefer the look of another ENB, that’s fine. Get one that’s compatible with Cathedral Weathers (there are plenty). We are using Luminosity for a lighting overhaul. I mention that here because it matters to some ENBs. Luminosity is also very lightweight and doesn’t make drastic changes that should impact which ENB you choose
 
 # How to start the game
 
@@ -147,6 +151,8 @@ Now you’ve got the modlist installed and running. You have Mod Organizer open 
 # Hardware Requirements
 
 I am playing this modlist on a fairly new, fairly high end laptop running an Nvidia 3080 mobile. Playing at 4k with ENB on, letting Dyndolod do it’s thing and recording I get around 45-55 FPS moving around outside of Whiterun. The area outside of Whiterun is very busy in this game and is one of the most taxing areas to test the FPS. I recommend a computer with at least 6GB of dedicated Video RAM and 16GB of RAM.
+
+This Modlist requires 250 GB of Drive Space. I strongly recommend an SSD or M.2 Drive with at least 270 GB of free space. The Downloads folder is just under 100 GB. If you choose someplace other than default download location you will be able to use about 100 GB less space
 
 If your performance is too low you can download Bethini and try medium settings or try turning down your resolution to 1440p or 1080p
 Bethini link: https://www.nexusmods.com/skyrimspecialedition/mods/4875
@@ -236,7 +242,7 @@ Oh Wait. You DID change Mods that change World and Cell Records. You Poor Unfort
 
 Re-enable the mods: xLODGen Resource - SSE Terrain Tamriel and Landscapes - Cathedral Concept LODS. Unhide any hidden contents in these mods. On the right hand side move SSE-Terrain-Tamriel.esm to the very top of the load order, right after the Creation Club stuff. I had the content hidden so nobody would accidentally turn them on and wreck their games. When you’re done Creating a new DynDOLOD Output, hide the resources inside these mods again and disable them.
 
-You Will Need to Run xLODGen and DynDOLOD. This is normally time consuming like ½ hour for XlodGen and another ½ hour for Dyndolod. But we’re running seasons mods and A Clear Map. First go get your tools and get them installed into Mod organizer
+You Will Need to Run xLODGen and DynDOLOD. This is normally time consuming like ½ hour for XlodGen and another ½ hour for Dyndolod. But we’re running seasons mods and A Clear Map of Skyrim. First go get your tools and get them installed into Mod organizer
 
 https://www.nexusmods.com/skyrimspecialedition/mods/32382?tab=files
 
