@@ -112,6 +112,10 @@ If you prefer the look of another ENB, that’s fine. Get one that’s compatibl
 
 Go to the installation folder and locate an executable named ModOrganizer.exe and launch it. Once it is launched, there will be a dropdown box on the top right and a big run button right next to it. Make sure it is set to The End is Nigh by selecting it in the dropdown box and then hitting the run button.
 
+## Screen Resolution
+
+In Mod Organizer, Click the down arrow on the puzzle pieces and go to INI Editor. On the skyrimprefs.ini tab iSize H=xxxx and iSize W=xxxx. Change these values to change what resolution you want to run the game at. Right above those entries are the entries for running fullscreen and borderless if you want to change them
+
 # Updates
 
 If this Modlist receives an update, please check the Changelog before doing anything. Always backup your saves or start a new game after updating.
