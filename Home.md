@@ -69,6 +69,10 @@ Click the Go/Begin button.
 
 Wait for Wabbajack to finish.
 
+### If Installing From Nexus Wabbajack File
+
+If you manually downloaded the Wabbajack file for this modlist from the Nexus, no fears. Simply copy The End is Nigh.wabbajack into your Wabbajack folder , open Wabbajack and choose Install From Disk. Point the installer at The End is Nigh.wabbajack you just copied
+
 ### Problems with Wabbajack
 
 There are a lot of different scenarios where Wabbajack will produce an error. Re-running Wabbajack fixes most problems and will continue where it left off, so you lose no progress.
