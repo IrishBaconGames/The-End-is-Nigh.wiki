@@ -144,7 +144,9 @@ Gameplay has received a face lift from a number of mods. I wanted a Vanilla Plus
 
 NPCs have been overhauled by many different mods Including Fresh Faces, Kalilies, Pandorable’s, and  Bijin. Interesting NPCs, Citizens of Tamriel and AI Overhaul are also in the mix. There are a few mods added to expand the dialogue system is Skyrim, so NPCs and Player characters will have more dialogue options.
 
-Enemy NPCs have been overhauled using Rogues 'n Raiders and other supported mods. They have been scaled up to level with the player and the encounter zones have been re-set. Quite a few radiant quest areas have been reworked and are claimable for local factions using the Lawbringer series.
+If the End id Nigh, you might want some friends at your side. We will be using Improved Follower Dialogue - Lydia, Serana Dialogue Edit, and Serana Dialogue Add-On to make Lydia and Serana more interesting. We can also invite Hoth, Lucien, Recorder, and Sofia along for our journey. Nether's Follower Framework is a great way to control multiple vanilla followers. I don't suggest using it to control Hoth, Sofia, or Lucien. I haven't had any problems importing Recorder into the follower framework.
+
+Enemy NPCs have been overhauled using Forsworn Skinchangers & Gravesingers, OBIS, Rogues 'n Raiders, Vampires Clans and Bloodlines, DUI, and DERP. All of those mods will be buffed up by Know your Enemy and Skyrim Revamped. Many radiant quest areas have been reworked and can be claimed for local factions using the Lawbringer series.
 
 This modlist has received a full graphical overhaul. I chose to use 2k texture packs to keep the game playable on most computers. The heavy lifting here is done mostly using Project Clarity for cleaned up baseline textures. Rally’s All the Things, Skyrim 2018, 2020 and various Cathedral mods are used as a baseline for texture overhauls. I rely on big packs and load order for texture overhauls and have not gone after too many specific one texture item mods to save on disk space (see hardware requirements below).
 
@@ -209,7 +211,7 @@ I have manually edited/fixed a few mods with unresolved errors using Xedit. This
 
 https://www.nexusmods.com/skyrimspecialedition/mods/164
 
-As of this writing the “Active” plugin count is 240. 254 is the maximum allowed. If you think you might go over you’ll need to start Merging (YUCK!!!) or “eslify” some of your active mods to get the count down. I suggest adding this script to your SSE Edit:
+As of this writing the “Active” plugin count is 250. 254 is the maximum allowed. If you think you might go over you’ll need to start Merging (YUCK!!!) or “eslify” some of your active mods to get the count down. I suggest adding this script to your SSE Edit:
 
 https://www.nexusmods.com/skyrimspecialedition/mods/27568
 
