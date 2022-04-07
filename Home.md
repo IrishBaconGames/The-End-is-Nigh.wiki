@@ -92,7 +92,7 @@ If Wabbajack doesn’t recognize your game try launching the game as outlined in
 
 ## Game Folder Files
 
-The End is Nigh uses a few mods that will be required to be moved to your Skyrim Game Directory. Copy these files into your Skyrim Game folder. Mine is at D:\Steam\steamapps\common\Skyrim Special Edition. Yours may differ. I did not feel comfortable putting cleaned masters to include Creation club into a modlist, then including a stock game folder including Bethesda’s .bsa’s in a stock game folder. That's too close piracy for me. The files in the game folders are the manual installation parts of required mods like SKSE and SSE Engine Fixes. They will cause no harm 
+The End is Nigh uses a few mods that will be required to be moved to your Skyrim Game Directory. Copy these files into your Skyrim Game folder. Mine is at D:\Steam\steamapps\common\Skyrim Special Edition. Yours may differ. The files in the game folders are the manual installation parts of required mods like SKSE and SSE Engine Fixes. They will cause no harm 
 
 ## Creation Club
 
