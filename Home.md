@@ -112,6 +112,10 @@ https://www.afkmods.com/index.php?/files/file/2241-the-truth-enb/
 
 If you prefer the look of another ENB, that’s fine. Get one that’s compatible with Cathedral Weathers (there are plenty). We are using Luminosity for a lighting overhaul. I mention that here because it matters to some ENBs. Luminosity is also very lightweight and doesn’t make drastic changes that should impact which ENB you choose
 
+## Join us on Discord
+
+If you have any questions, want to make suggestions, or just want to hang out Join us at: https://discord.gg/UuB8YWpj
+
 # How to start the game
 
 Go to the installation folder and locate an executable named ModOrganizer.exe and launch it. Once it is launched, there will be a dropdown box on the top right and a big run button right next to it. Make sure it is set to The End is Nigh by selecting it in the dropdown box and then hitting the run button.
