@@ -158,6 +158,8 @@ This modlist has full seasonal support. The game starts on the first day of fall
 
 Town locations and building interiors have been reworked using JK’s Skyrim. All vanilla houses have been updated and will allow for adoption of up to 6 children
 
+The full Modlist and Load order are avalable on Load Order Library: https://loadorderlibrary.com/lists/the-end-is-nigh
+
 ### Endorsements
 
 Now you’ve got the modlist installed and running. You have Mod Organizer open and you can see all the mods in this list. Do me a favor. You see the hearts next to the mods? Click on them. This will send endorsements out to the mod authors who created them and is an easy way to say thanks to them for all the hard work they did for free. Skyrim has the best modding community I have ever seen. They have kept this game alive for over ten years patching Bethesda’s work, making the game look better, run smoother, adding content to quests, objects, NPCs, gear, gameplay overhauls, and building compatibility patches to get their mods to work well with each other. All they ask is for an endorsement for their work. I call that a bargain. Especially when The End is Nigh...
