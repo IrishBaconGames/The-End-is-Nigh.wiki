@@ -114,7 +114,7 @@ If you prefer the look of another ENB, that’s fine. Get one that’s compatibl
 
 ## Join us on Discord
 
-If you have any questions, want to make suggestions, or just want to hang out Join us at: https://discord.gg/UuB8YWpj
+If you have any questions, want to make suggestions, or just want to hang out Join us at: https://discord.gg/zYRRdjWYRJ
 
 # How to start the game
 
